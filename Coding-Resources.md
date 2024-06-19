@@ -14,6 +14,8 @@
 
 [Data Manipulation with dplyr](https://statkclee.github.io/R-ecology-lesson/04-dplyr.html)
 
+[Using R and Qualtrics](https://cran.r-project.org/web/packages/qualtRics/vignettes/qualtRics.html) - Tool for importing Qualtrics data into R
+
 
 
 # SAS
