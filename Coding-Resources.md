@@ -1,5 +1,7 @@
 # Python
 
+[Data Manipulation with 
+
 # R
 
 [Big Book of R](https://www.bigbookofr.com/index.html)
@@ -8,8 +10,22 @@
 
 [APA Styling with R](https://rpubs.com/YaRrr/papaja_guide)
 
+[Data Manipulation with dplyr](https://statkclee.github.io/R-ecology-lesson/04-dplyr.html)
+
 
 
 # SAS
 
 [Kent State SAS Tutorials](https://libguides.library.kent.edu/SAS/home)
+
+[SAS Nerd](https://sasnrd.com/)
+
+# Other Good Resources
+
+[UCLA Advanced Computing Research Data Analysis Examples](https://stats.oarc.ucla.edu/other/dae/)
+
+[Flavio Coding Resources](https://flaviocopes.com/)
+
+[Data Flair](https://data-flair.training/blogs/)
+
+[Guru99](https://www.guru99.com/) - Tons of Resources
