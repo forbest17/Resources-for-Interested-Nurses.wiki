@@ -1,6 +1,8 @@
 # Python
 
-[Data Manipulation with 
+[Python for Data Science](https://elitedatascience.com/python-quickstart)
+
+[Python for Everybody](https://www.py4e.com/)
 
 # R
 
@@ -29,3 +31,5 @@
 [Data Flair](https://data-flair.training/blogs/)
 
 [Guru99](https://www.guru99.com/) - Tons of Resources
+
+[Teaching and Learning with Jupyter](https://jupyter4edu.github.io/jupyter-edu-book/)
